@@ -270,7 +270,7 @@ if ($InstallWindowsSDK) {
             Write-Host -NoNewLine "Installing WinSDK..."
 
             $setupPath = Join-Path "$isoDrive" "WinSDKSetup.exe"
-            Start-Process -Wait $setupPath "/features $WindowsSDKOptions /q"
+            Start-Process -Wait $setupPath "/features + /q"
             Write-Host "Done"
         }
         else {
